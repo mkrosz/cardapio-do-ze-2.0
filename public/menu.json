@@ -1,0 +1,130 @@
+{
+  "items": [
+    {
+      "id": "prato-01",
+      "name": "Feijoada Completa",
+      "category": "Pratos",
+      "price": 42.9,
+      "description": "Feijoada tradicional com carnes selecionadas, acompanhada de arroz, couve refogada, farofa e laranja.",
+      "ingredients": ["Feijão preto", "Carne seca", "Linguiça", "Costelinha", "Arroz", "Couve", "Farofa", "Laranja"],
+      "allergens": [],
+      "image": "images/feijoada.svg",
+      "available": true,
+      "highlight": "Prato do dia"
+    },
+    {
+      "id": "prato-02",
+      "name": "Parmegiana de Frango",
+      "category": "Pratos",
+      "price": 36.5,
+      "description": "Filé de frango empanado, coberto com molho de tomate e queijo gratinado, servido com arroz e batata frita.",
+      "ingredients": ["Frango", "Farinha de rosca", "Molho de tomate", "Queijo mussarela", "Arroz", "Batata"],
+      "allergens": ["Glúten", "Lactose", "Ovo"],
+      "image": "images/parmegiana.svg",
+      "available": true
+    },
+    {
+      "id": "prato-03",
+      "name": "Risoto de Cogumelos",
+      "category": "Pratos",
+      "price": 39.9,
+      "description": "Risoto cremoso de arroz arbóreo com mix de cogumelos frescos e parmesão.",
+      "ingredients": ["Arroz arbóreo", "Cogumelos", "Caldo de legumes", "Parmesão", "Manteiga", "Cebola"],
+      "allergens": ["Lactose"],
+      "image": "images/risoto.svg",
+      "available": false,
+      "highlight": "Novidade"
+    },
+    {
+      "id": "bebida-01",
+      "name": "Suco de Laranja Natural",
+      "category": "Bebidas",
+      "price": 9.5,
+      "description": "Suco de laranja espremido na hora, sem adição de açúcar.",
+      "ingredients": ["Laranja"],
+      "allergens": [],
+      "image": "images/suco-laranja.svg",
+      "available": true
+    },
+    {
+      "id": "bebida-02",
+      "name": "Limonada Suíça",
+      "category": "Bebidas",
+      "price": 11,
+      "description": "Limão batido com casca, leite condensado e gelo. Refrescante e cremosa.",
+      "ingredients": ["Limão", "Leite condensado", "Gelo"],
+      "allergens": ["Lactose"],
+      "image": "images/limonada.svg",
+      "available": true,
+      "highlight": "Novidade"
+    },
+    {
+      "id": "bebida-03",
+      "name": "Refrigerante Lata",
+      "category": "Bebidas",
+      "price": 6,
+      "description": "Lata de 350 ml, nos sabores cola, guaraná ou limão.",
+      "ingredients": ["Água gaseificada", "Açúcar", "Aromatizantes"],
+      "allergens": [],
+      "image": "images/refrigerante.svg",
+      "available": false
+    },
+    {
+      "id": "sobremesa-01",
+      "name": "Pudim de Leite",
+      "category": "Sobremesas",
+      "price": 14.9,
+      "description": "Pudim de leite condensado com calda de caramelo, textura lisinha e sem furinhos.",
+      "ingredients": ["Leite condensado", "Leite", "Ovos", "Açúcar"],
+      "allergens": ["Lactose", "Ovo"],
+      "image": "images/pudim.svg",
+      "available": true,
+      "highlight": "Prato do dia"
+    },
+    {
+      "id": "sobremesa-02",
+      "name": "Brownie com Sorvete",
+      "category": "Sobremesas",
+      "price": 18.5,
+      "description": "Brownie de chocolate meio amargo quentinho com bola de sorvete de creme.",
+      "ingredients": ["Chocolate", "Farinha de trigo", "Manteiga", "Ovos", "Sorvete de creme", "Nozes"],
+      "allergens": ["Glúten", "Lactose", "Ovo", "Nozes"],
+      "image": "images/brownie.svg",
+      "available": true
+    },
+    {
+      "id": "porcao-01",
+      "name": "Batata Frita",
+      "category": "Porções",
+      "price": 24,
+      "description": "Porção generosa de batatas fritas crocantes com sal e orégano. Serve 2 pessoas.",
+      "ingredients": ["Batata", "Óleo vegetal", "Sal", "Orégano"],
+      "allergens": [],
+      "image": "images/batata-frita.svg",
+      "available": true
+    },
+    {
+      "id": "porcao-02",
+      "name": "Isca de Frango Empanada",
+      "category": "Porções",
+      "price": 29.9,
+      "description": "Iscas de frango empanadas e douradas, servidas com molho especial da casa.",
+      "ingredients": ["Frango", "Farinha de rosca", "Ovos", "Maionese temperada"],
+      "allergens": ["Glúten", "Ovo"],
+      "image": "images/isca-frango.svg",
+      "available": false
+    },
+    {
+      "id": "porcao-03",
+      "name": "Mandioca Frita",
+      "category": "Porções",
+      "price": 22,
+      "description": "Mandioca cozida e frita, macia por dentro e crocante por fora.",
+      "ingredients": ["Mandioca", "Óleo vegetal", "Sal"],
+      "allergens": [],
+      "image": "images/mandioca.svg",
+      "available": true,
+      "highlight": "Novidade"
+    }
+  ]
+}
