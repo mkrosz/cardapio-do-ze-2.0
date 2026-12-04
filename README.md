@@ -81,7 +81,7 @@ index.html, vite.config.ts, tsconfig.json, package.json
       "description": "Feijoada completa.",
       "ingredients": ["feijão preto", "carne seca"],
       "allergens": [],
-      "image": "images/feijoada.svg",
+      "image": "https://loremflickr.com/600/600/feijoada,food?lock=1",
       "available": true,
       "highlight": "Prato do dia"
     }
@@ -91,7 +91,7 @@ index.html, vite.config.ts, tsconfig.json, package.json
 
 - `category`: `Pratos`, `Bebidas`, `Sobremesas` ou `Porções`.
 - `price`: número, em reais.
-- `image`: caminho relativo (resolvido com `BASE_URL`) ou URL completa.
+- `image`: URL externa do banco de imagens gratuito [LoremFlickr](https://loremflickr.com/), no formato `https://loremflickr.com/600/600/PALAVRAS?lock=N` (palavras-chave em inglês separadas por vírgula; o `lock` fixa a mesma foto para o item). Também aceita caminho relativo (resolvido com `BASE_URL`). Se a imagem não carregar, a interface usa o fallback local `images/placeholder.svg`.
 - `highlight` é opcional: `Prato do dia` ou `Novidade`.
 - Itens inválidos são ignorados, com `console.warn`.
 

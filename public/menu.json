@@ -8,7 +8,7 @@
       "description": "Feijoada tradicional com carnes selecionadas, acompanhada de arroz, couve refogada, farofa e laranja.",
       "ingredients": ["Feijão preto", "Carne seca", "Linguiça", "Costelinha", "Arroz", "Couve", "Farofa", "Laranja"],
       "allergens": [],
-      "image": "images/feijoada.svg",
+      "image": "https://loremflickr.com/600/600/feijoada,food?lock=1",
       "available": true,
       "highlight": "Prato do dia"
     },
@@ -20,7 +20,7 @@
       "description": "Filé de frango empanado, coberto com molho de tomate e queijo gratinado, servido com arroz e batata frita.",
       "ingredients": ["Frango", "Farinha de rosca", "Molho de tomate", "Queijo mussarela", "Arroz", "Batata"],
       "allergens": ["Glúten", "Lactose", "Ovo"],
-      "image": "images/parmegiana.svg",
+      "image": "https://loremflickr.com/600/600/chicken,parmesan?lock=2",
       "available": true
     },
     {
@@ -31,7 +31,7 @@
       "description": "Risoto cremoso de arroz arbóreo com mix de cogumelos frescos e parmesão.",
       "ingredients": ["Arroz arbóreo", "Cogumelos", "Caldo de legumes", "Parmesão", "Manteiga", "Cebola"],
       "allergens": ["Lactose"],
-      "image": "images/risoto.svg",
+      "image": "https://loremflickr.com/600/600/risotto,mushroom?lock=3",
       "available": false,
       "highlight": "Novidade"
     },
@@ -43,7 +43,7 @@
       "description": "Suco de laranja espremido na hora, sem adição de açúcar.",
       "ingredients": ["Laranja"],
       "allergens": [],
-      "image": "images/suco-laranja.svg",
+      "image": "https://loremflickr.com/600/600/orange,juice?lock=4",
       "available": true
     },
     {
@@ -54,7 +54,7 @@
       "description": "Limão batido com casca, leite condensado e gelo. Refrescante e cremosa.",
       "ingredients": ["Limão", "Leite condensado", "Gelo"],
       "allergens": ["Lactose"],
-      "image": "images/limonada.svg",
+      "image": "https://loremflickr.com/600/600/lemonade?lock=5",
       "available": true,
       "highlight": "Novidade"
     },
@@ -66,7 +66,7 @@
       "description": "Lata de 350 ml, nos sabores cola, guaraná ou limão.",
       "ingredients": ["Água gaseificada", "Açúcar", "Aromatizantes"],
       "allergens": [],
-      "image": "images/refrigerante.svg",
+      "image": "https://loremflickr.com/600/600/soda,drink?lock=6",
       "available": false
     },
     {
@@ -77,7 +77,7 @@
       "description": "Pudim de leite condensado com calda de caramelo, textura lisinha e sem furinhos.",
       "ingredients": ["Leite condensado", "Leite", "Ovos", "Açúcar"],
       "allergens": ["Lactose", "Ovo"],
-      "image": "images/pudim.svg",
+      "image": "https://loremflickr.com/600/600/flan,dessert?lock=7",
       "available": true,
       "highlight": "Prato do dia"
     },
@@ -89,7 +89,7 @@
       "description": "Brownie de chocolate meio amargo quentinho com bola de sorvete de creme.",
       "ingredients": ["Chocolate", "Farinha de trigo", "Manteiga", "Ovos", "Sorvete de creme", "Nozes"],
       "allergens": ["Glúten", "Lactose", "Ovo", "Nozes"],
-      "image": "images/brownie.svg",
+      "image": "https://loremflickr.com/600/600/brownie?lock=8",
       "available": true
     },
     {
@@ -100,7 +100,7 @@
       "description": "Porção generosa de batatas fritas crocantes com sal e orégano. Serve 2 pessoas.",
       "ingredients": ["Batata", "Óleo vegetal", "Sal", "Orégano"],
       "allergens": [],
-      "image": "images/batata-frita.svg",
+      "image": "https://loremflickr.com/600/600/fries?lock=9",
       "available": true
     },
     {
@@ -111,7 +111,7 @@
       "description": "Iscas de frango empanadas e douradas, servidas com molho especial da casa.",
       "ingredients": ["Frango", "Farinha de rosca", "Ovos", "Maionese temperada"],
       "allergens": ["Glúten", "Ovo"],
-      "image": "images/isca-frango.svg",
+      "image": "https://loremflickr.com/600/600/chicken,fried?lock=10",
       "available": false
     },
     {
@@ -122,7 +122,7 @@
       "description": "Mandioca cozida e frita, macia por dentro e crocante por fora.",
       "ingredients": ["Mandioca", "Óleo vegetal", "Sal"],
       "allergens": [],
-      "image": "images/mandioca.svg",
+      "image": "https://loremflickr.com/600/600/cassava,fried?lock=11",
       "available": true,
       "highlight": "Novidade"
     }

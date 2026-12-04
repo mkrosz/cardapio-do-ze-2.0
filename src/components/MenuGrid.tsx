@@ -36,6 +36,14 @@ export function MenuTile({ item, index, onSelect }: MenuTileProps) {
             alt={item.name}
             loading="lazy"
             decoding="async"
+            referrerPolicy="no-referrer"
+            onError={(event) => {
+              // Usa a imagem local se a externa falhar, sem repetir o erro em loop.
+              const fallback = assetUrl('images/placeholder.svg');
+              if (event.currentTarget.src !== fallback && !event.currentTarget.src.endsWith('images/placeholder.svg')) {
+                event.currentTarget.src = fallback;
+              }
+            }}
           />
         )}
         {item.highlight && <span className="badge badge-highlight">{item.highlight}</span>}

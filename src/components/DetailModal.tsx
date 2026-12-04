@@ -86,7 +86,19 @@ export function DetailModal({ item, onClose, onAdd }: DetailModalProps) {
           ×
         </button>
         {item.image && (
-          <img className="modal-image" src={assetUrl(item.image)} alt={item.name} />
+          <img
+            className="modal-image"
+            src={assetUrl(item.image)}
+            alt={item.name}
+            referrerPolicy="no-referrer"
+            onError={(e) => {
+              // Fallback local, sem loop caso o placeholder também falhe
+              const placeholder = assetUrl('images/placeholder.svg');
+              if (e.currentTarget.src !== new URL(placeholder, document.baseURI).href) {
+                e.currentTarget.src = placeholder;
+              }
+            }}
+          />
         )}
         <div className="modal-body">
           {item.highlight && <span className="badge">{item.highlight}</span>}
