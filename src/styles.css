@@ -1,18 +1,18 @@
 :root {
-  --color-bg: #fff8f0;
+  --color-bg: #f1f8f4;
   --color-surface: #ffffff;
-  --color-text: #2b1d14;
-  --color-muted: #5f4e43;
-  --color-primary: #b3300f;
-  --color-primary-dark: #8c240a;
-  --color-border: #e6d5c5;
+  --color-text: #12261c;
+  --color-muted: #455a4e;
+  --color-primary: #1b6b4a;
+  --color-primary-dark: #124d35;
+  --color-border: #cfe3d7;
   --color-highlight: #ffd34d;
   --color-highlight-text: #3a2a00;
   --color-soldout: #3d3d3d;
   --color-whatsapp: #0b6b3a;
   --radius: 12px;
   --gap: 12px;
-  --shadow: 0 2px 8px rgba(43, 29, 20, 0.15);
+  --shadow: 0 2px 8px rgba(18, 38, 28, 0.15);
 }
 
 *,
@@ -117,7 +117,7 @@ p {
 }
 
 .btn:hover:not(:disabled) {
-  background: #fde8dc;
+  background: #dcefe4;
 }
 
 .btn-primary {
@@ -313,7 +313,7 @@ p {
 /* Skeleton */
 .skeleton-tile {
   aspect-ratio: 1 / 1;
-  background: #ead9c9;
+  background: #d3e6db;
   border-radius: var(--radius);
   animation: skeleton-pulse 1.2s ease-in-out infinite;
 }
@@ -456,7 +456,7 @@ p {
 }
 
 .cart-btn:hover {
-  background: #fde8dc;
+  background: #dcefe4;
 }
 
 .cart-qty {
